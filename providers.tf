@@ -7,8 +7,9 @@ terraform {
   }
   backend "s3" {
     bucket = "gopalterraformstatefile"
-    key    = "statefile"
+    key    = "statefile.tfstate"
     region = "ap-south-1"
+    use_lockfile = true
   }
 }
 

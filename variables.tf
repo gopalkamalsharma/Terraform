@@ -1,9 +1,9 @@
 variable "ami_id" {
-    default = "ami-01a00762f46d584a1"
+  default = "ami-01a00762f46d584a1"
 }
 
-variable "instance_size"{
-    default = "t2.micro"
+variable "instance_size" {
+  default = "t2.micro"
 }
 
 variable "s3_Bucket_Name" {
