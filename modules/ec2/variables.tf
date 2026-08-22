@@ -7,3 +7,8 @@ variable "instance_size" {
   type        = string
   description = "This is the size of ec2 instance"
 }
+
+variable "subnet_name" {
+  description = "name of the subnet"
+  type = string
+}

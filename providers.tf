@@ -6,9 +6,10 @@ terraform {
     }
   }
   backend "s3" {
-    bucket = "gopalterraformstatefile"
-    key    = "statefile.tfstate"
-    region = "ap-south-1"
+    bucket       = "gopalterraformstatefile"
+    key          = "statefile.tfstate"
+    region       = "ap-south-1"
+    encrypt      = true
     use_lockfile = true
   }
 }
